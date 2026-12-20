@@ -1,0 +1,13 @@
+local o = vim.opt
+o.number = true -- show file row number
+o.relativenumber = true -- row number is relative to cursor
+o.mouse = 'nc' -- mouse enabled in modes: normal & command-line
+o.ignorecase = true -- default ignore case when search
+o.smartcase = true -- when ignorecase is enabled, if a search includes a mayus it will disable ignorecase
+o.undofile = true -- persists file undo's between sessions
+o.signcolumn = 'yes' -- it allows adding columns to the left of the numbers, like error warnings
+o.splitright = true -- when using vsplit cursor moves to new window on the right
+o.splitbelow = true -- same as above but for (horizontal) split and below
+o.scrolloff = 8 -- to have at least n lines above or below cursor when scrolling off screen
+o.expandtab = true -- when using tabs it converts the tabs to spaces
+o.winborder = 'rounded' -- floating windows will have rounded style
