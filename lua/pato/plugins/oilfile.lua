@@ -8,6 +8,7 @@ require("oil").setup({
         columns = {
                 "icon",
         },
+        show_hidden = true,
 })
 -- Oil keymaps
 vim.keymap.set('n', '<leader>oo', '<cmd>Oil --float .<cr>', { desc = 'Open Oil in project directory.' })
