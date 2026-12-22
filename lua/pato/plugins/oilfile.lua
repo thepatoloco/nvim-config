@@ -5,10 +5,17 @@ vim.pack.add({
 })
 require("oil").setup({
         default_file_explorer = true,
+        delete_to_trash = true,
         columns = {
                 "icon",
         },
-        show_hidden = true,
+        view_options = {
+                show_hidden = true,
+                natural_order = true,
+                is_always_hidden = function(name, _)
+                        return name == '..' or name == '.git' or name == '.claude'
+                end
+        },
 })
 -- Oil keymaps
 vim.keymap.set('n', '<leader>oo', '<cmd>Oil --float .<cr>', { desc = 'Open Oil in project directory.' })
