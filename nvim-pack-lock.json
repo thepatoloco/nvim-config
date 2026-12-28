@@ -1,5 +1,10 @@
 {
   "plugins": {
+    "nvim-treesitter": {
+      "rev": "0ea9b65612c28ea189430686c57c37df9b0b9551",
+      "src": "https://github.com/nvim-treesitter/nvim-treesitter",
+      "version": "'main'"
+    },
     "nvim-web-devicons": {
       "rev": "a4ae0b8c865d28e45eb364168ec0548cc54ab82b",
       "src": "https://github.com/nvim-tree/nvim-web-devicons"

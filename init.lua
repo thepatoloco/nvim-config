@@ -8,3 +8,6 @@ require('pato.autocmds')
 require('pato.plugins.colorscheme')
 require('pato.plugins.oilfile')
 require('pato.plugins.telescope')
+require('pato.plugins.treesitter')
+
+require('lsp.lsp')
