@@ -11,3 +11,5 @@ o.splitbelow = true -- same as above but for (horizontal) split and below
 o.scrolloff = 8 -- to have at least n lines above or below cursor when scrolling off screen
 o.expandtab = true -- when using tabs it converts the tabs to spaces
 o.winborder = 'rounded' -- floating windows will have rounded style
+o.shiftwidth = 4 -- The number of spaces in indents
+o.tabstop = 4 -- The size of the horizontal tab

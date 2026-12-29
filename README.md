@@ -1,5 +1,6 @@
 Requirements:
 ```bash
+brew install tree-sitter-cli
 brew install ripgrep
 ```
 
