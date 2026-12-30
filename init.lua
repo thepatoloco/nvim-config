@@ -11,3 +11,5 @@ require('pato.plugins.telescope')
 require('pato.plugins.treesitter')
 
 require('lsp.lsp')
+require('lsp.autocmds')
+require('lsp.keymaps')
